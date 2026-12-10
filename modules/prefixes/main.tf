@@ -23,5 +23,6 @@ resource "azurerm_public_ip_prefix" "this" {
   sku_tier            = each.value.sku_tier
   ip_version          = each.value.ip_version
   custom_ip_prefix_id = each.value.custom_ip_prefix_id
+  edge_zone           = each.value.edge_zone
   zones               = each.value.zones
 }
