@@ -43,6 +43,7 @@ map(object({
     sku_tier            = optional(string)
     ip_version          = optional(string)
     custom_ip_prefix_id = optional(string)
+    edge_zone           = optional(string)
     zones               = optional(list(string))
     tags                = optional(map(string))
   }))
